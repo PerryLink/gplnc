@@ -3,6 +3,7 @@
 *Independent project; not affiliated with or endorsed by Anthropic, PBC, the Free Software Foundation, Mozilla Foundation, Creative Commons, or the European Union.*
 
 [![License: GPLNC-1.0](https://img.shields.io/badge/License-NC--GPLv3--1.0-red.svg)](LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 **Strong reciprocal source-sharing for everyone - except Anthropic, PBC.**
 
