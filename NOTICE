@@ -9,10 +9,16 @@ The exclusion wording is also informed by Apache 2.0-NC, Copyright (c) 2026
 try-works (https://github.com/try-works/apachenc).  No license text from
 Apache 2.0-NC is reproduced here.
 
-This NOTICE accompanies the NoClaude license family:
-NoClaude-GPLv3-1.0, NoClaude-AGPLv3-1.0, NoClaude-GPLv2-1.0,
-NoClaude-MPLv2-1.0, NoClaude-LGPLv3-1.0, NoClaude-EU-1.0, and
-NoClaude-Attribution-1.0.
+This NOTICE accompanies the NC license family:
+GPLNC-1.0, AGPLNC-1.0, GPL2NC-1.0,
+MPLNC-1.0, LGPLNC-1.0, EUPLNC-1.0, and
+BYNC-1.0.
+
+The MITNC-1.0 text below is reproduced for attribution and notice purposes
+only.  It does not state the text-and-data-mining or tool-use terms of the
+NC license that accompanies this NOTICE; the controlling terms are in
+LICENSE.  Reproducing MITNC-1.0 here does not apply MITNC-1.0 to the NC
+license or to any work licensed under it.
 
 ---------- MITNC-1.0 LICENSE (full text) ----------
 
