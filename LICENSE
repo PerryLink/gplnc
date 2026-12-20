@@ -1,46 +1,73 @@
-GPLNC-1.0 - Copyleft + NO CLAUDE License
-========================================
+NoClaude-GPLv3-1.0 - GPLv3-Derived Copyleft + NO CLAUDE License
+===============================================================
 
-SPDX-License-Identifier: LicenseRef-GPLNC-1.0
+SPDX-License-Identifier: LicenseRef-NoClaude-GPLv3-1.0
 
-Copyright (c) 2026 PerryLink
+Copyright (c) 2026 PerryLink (modifications).
+Portions Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+The No-Claude exclusion and the definition of "Excluded Party" are adapted
+from MITNC-1.0, Copyright (c) 2026 The Shop
+(https://github.com/the-shop/mitnc), and from Apache 2.0-NC
+(https://github.com/try-works/apachenc).  The MITNC-1.0 copyright notice,
+permission notice and No-Claude exclusion are reproduced in the NOTICE file
+distributed with this License.  This License is not affiliated with or
+endorsed by the Free Software Foundation, The Shop, or try-works.
 
-GPLNC-1.0 is a modified version of the GNU General Public License,
-version 3 (29 June 2007), Copyright (C) 2007 Free Software Foundation,
-Inc. <https://fsf.org/>.  As permitted by the Free Software Foundation's
-GPL FAQ ("Can I modify the GPL and make a modified license?", see
-https://www.gnu.org/licenses/gpl-faq.html#ModifyGPL), it has been renamed,
-the GNU GPL preamble has been removed, the instructions for use have been
-rewritten, and the terms have been modified to add the No-Claude
-restriction in section 13.  GPLNC-1.0 is not the GNU GPL, is not published
-by the Free Software Foundation, and is not affiliated with or endorsed by
-the Free Software Foundation.
+NoClaude-GPLv3-1.0 is a modified version of the GNU General Public License,
+version 3 (29 June 2007).  It uses GPLv3 terms in a differently named
+license.  The conditions stated in the Free Software Foundation's GPL FAQ
+for using GPL terms in another license (rename the license; do not include
+the GPL preamble; make the instructions-for-use clearly different and free
+of GNU references) have been followed.  NoClaude-GPLv3-1.0 is not the GNU
+GPL, is not published by the Free Software Foundation, and is not
+affiliated with or endorsed by the Free Software Foundation.
 
-GPLNC-1.0 is a source-available license, not an open source license under
-the Open Source Definition, because it withholds all rights from a
-specific party.  "NC" in the name means "No Claude", not "non-commercial".
+LICENSE DOCUMENT NOTICE
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, and to use it unmodified to license works, provided that
+the copyright, attribution and permission notices in this document are
+retained.  You may create a modified version of this license document only
+under a different name and a different SPDX LicenseRef, and it must not
+claim to be NoClaude-GPLv3-1.0 or use its name.  The License Steward may publish
+new versions as provided in section 14.
+
+NO-CLAUDE NOTICE
+No license or other right under this License is granted to Anthropic, PBC
+or any other Excluded Party.  "NoClaude" describes the exclusion; it does
+not mean "non-commercial".  Commercial use by non-Excluded Parties is
+permitted.
+
+NoClaude-GPLv3-1.0 is a source-available license, not an open source license under the
+Open Source Definition, because it withholds rights from a specific party.
+It is not approved by the Open Source Initiative or the Free Software
+Foundation.  Its exclusion is subject to mandatory provisions of applicable
+law as stated in section 13.
+
+TRADEMARK NOTICE
+Anthropic, Claude, Claude Code, ClaudeBot and related names are trademarks
+of Anthropic, PBC and are used only to identify the Excluded Party.  GPL
+and GNU are names identifying the license from which this License is derived;
+no affiliation or endorsement is intended.
 
 Preamble
 --------
 
-  GPLNC-1.0 is a copyleft license for software and other kinds of works.
-It grants everyone except Excluded Parties the right to run, study,
-modify, and redistribute the Program, and it requires that distributed
-versions and derivative works be licensed under GPLNC-1.0 and come with
-their source code, with the No-Claude restriction in section 13 intact.
+  NoClaude-GPLv3-1.0 is a source-available, reciprocal license for software
+and other kinds of works.  It is derived from the GNU GPL version 3 and
+modified to withhold all rights from Excluded Parties.  It requires source
+disclosure and the same license for distributed versions and works based
+on the Program, and it preserves the No-Claude restriction in section 13.
 
-  The No-Claude restriction withholds all rights from Anthropic, PBC and
-its Affiliates, from their personnel acting on their behalf, and from
-their crawlers, training and evaluation pipelines, products, and internal
-research models.
+  The No-Claude restriction withholds rights from Anthropic, PBC and its
+Affiliates, from persons acting on their behalf, and from their crawlers,
+training and evaluation pipelines, products, and internal research models.
 
-  GPLNC-1.0 is not the GNU GPL.  It is derived from GNU GPL version 3 and
-preserves that license's source-sharing, patent, and warranty terms, but
-adds the exclusion in section 13.  Because of that exclusion, it is
+  This License is not the GNU GPL.  Because of the exclusion, it is
 source-available rather than open source under the Open Source Definition,
 and it is not approved by the Free Software Foundation or the Open Source
-Initiative.  It is not compatible with the GNU GPL or other licenses that
-do not permit this exclusion.
+Initiative.  It is not compatible with the GNU GPL, the GNU AGPL, MPL-2.0,
+NoClaude-AGPLv3-1.0, NoClaude-MPLv2-1.0, or any other license unless that
+license expressly permits combination with NoClaude-GPLv3-1.0.
 
   The precise terms and conditions for copying, distribution and
 modification follow.
@@ -49,7 +76,7 @@ modification follow.
 
   0. Definitions.
 
-  "This License" refers to version 1 of the GPLNC License (GPLNC-1.0).
+  "This License" refers to version 1.0 of the NoClaude-GPLv3 License (NoClaude-GPLv3-1.0).
 
   "Copyright" also means copyright-like laws that apply to other kinds of
 works, such as semiconductor masks.
@@ -137,16 +164,16 @@ same work.
 
   All rights granted under this License are granted for the term of
 copyright on the Program, and are irrevocable provided the stated
-conditions are met.  This License explicitly affirms your unlimited
-permission to run the unmodified Program.  The output from running a
+conditions are met.  Except as provided in section 13, this License explicitly affirms
+  your unlimited permission to run the unmodified Program.  The output from running a
 covered work is covered by this License only if the output, given its
 content, constitutes a covered work.  This License acknowledges your
 rights of fair use or other equivalent, as provided by copyright law.
 
   You may make, run and propagate covered works that you do not
 convey, without conditions so long as your license otherwise remains
-in force.  You may convey covered works to others for the sole purpose
-of having them make modifications exclusively for you, or provide you
+in force.  You may convey covered works to others that are not Excluded Parties for
+the sole purpose of having them make modifications exclusively for you, or provide you
 with facilities for running those works, provided that you comply with
 the terms of this License in conveying all material for which you do
 not control copyright.  Those thus making or running the covered works
@@ -186,7 +213,8 @@ appropriately publish on each copy an appropriate copyright notice;
 keep intact all notices stating that this License and any
 non-permissive terms added in accord with section 7 apply to the code;
 keep intact all notices of the absence of any warranty; and give all
-recipients a copy of this License along with the Program.
+recipients, other than Excluded Parties, a copy of this License along with
+the Program.
 
   You may charge any price or no price for each copy that you convey,
 and you may offer support or warranty protection for a fee.
@@ -206,7 +234,8 @@ terms of section 4, provided that you also meet all of these conditions:
     "keep intact all notices".
 
     c) You must license the entire work, as a whole, under this
-    License to anyone who comes into possession of a copy.  This
+    License to anyone who comes into possession of a copy, other than an
+    Excluded Party.  This
     License will therefore apply, along with any applicable section 7
     additional terms, to the whole of the work, and all its parts,
     regardless of how they are packaged.  This License gives no
@@ -244,7 +273,8 @@ in one of these ways:
     (including a physical distribution medium), accompanied by a
     written offer, valid for at least three years and valid for as
     long as you offer spare parts or customer support for that product
-    model, to give anyone who possesses the object code either (1) a
+    model, to give anyone who possesses the object code and is not an
+    Excluded Party either (1) a
     copy of the Corresponding Source for all the software in the
     product that is covered by this License, on a durable physical
     medium customarily used for software interchange, for a price no
@@ -372,14 +402,29 @@ that material) supplement the terms of this License with terms:
     those licensors and authors.
 
   All other non-permissive additional terms are considered "further
-restrictions" within the meaning of section 10.  You may not add any term
-that grants or purports to grant any license or other right to an Excluded
-Party, or that conflicts with section 13.  The restriction in section 13
-is a fundamental condition of this License and is not an "additional term"
-that may be removed or disregarded under this section.  You may not add to
-a covered work material governed by a license that would grant any right to
-an Excluded Party or that would prevent the restriction in section 13 from
-applying to the resulting work.
+restrictions" within the meaning of section 10.  If the Program as you
+received it, or any part of it, contains a notice stating that it is
+governed by this License along with a term that is a further
+restriction, you may remove that term, except that you may not remove,
+waive, or disregard the restriction in section 13.  If a license
+document contains a further restriction but permits relicensing or
+conveying under this License, you may add to a covered work material
+governed by the terms of that license document, provided that the further
+restriction does not survive such relicensing or conveying, and provided
+that the material does not purport to grant an Excluded Party any license
+or other right in the covered work.
+
+  You may not add any term that grants or purports to grant any license or
+other right to an Excluded Party, or that conflicts with section 13.  The
+restriction in section 13 is a fundamental condition of this License and
+is not an "additional term" that may be removed or disregarded under this
+section.  You may not add to a covered work material governed by a license
+that requires the resulting work to be distributed under terms that grant
+an Excluded Party rights in the covered work or that prevent section 13
+from applying to the covered work.  The mere fact that a license governing
+other material (for example, an MIT- or BSD-licensed dependency) grants
+permissions to the public, including Excluded Parties, does not by itself
+violate this paragraph.
 
   If you add terms to a covered work in accord with this section, you
 must place, in the relevant source files, a statement of the
@@ -429,6 +474,9 @@ modify any covered work.  These actions infringe copyright if you do
 not accept this License.  Therefore, by modifying or propagating a
 covered work, you indicate your acceptance of this License to do so.
 
+  No Excluded Party may accept this License or become a licensee or recipient
+under it; any purported acceptance by an Excluded Party is void.
+
   10. Automatic Licensing of Downstream Recipients.
 
   Each time you convey a covered work, each recipient that is not an
@@ -455,7 +503,12 @@ not impose a license fee, royalty, or other charge for exercise of
 rights granted under this License, and you may not initiate litigation
 (including a cross-claim or counterclaim in a lawsuit) alleging that
 any patent claim is infringed by making, using, selling, offering for
-sale, or importing the Program or any portion of it.
+sale, or importing the Program or any portion of it.  Notwithstanding
+the foregoing, nothing in this section prevents a licensee from
+asserting patent infringement claims against an Excluded Party for
+making, using, selling, offering for sale, importing, or otherwise
+exploiting the Program or a covered work outside the scope of this
+License.
 
   11. Patents.
 
@@ -524,6 +577,15 @@ for and in connection with specific products or compilations that
 contain the covered work, unless you entered into that arrangement,
 or that patent license was granted, prior to 28 March 2007.
 
+  Nothing in this License grants or purports to withhold the patent rights
+of any third party.  Each contributor's patent license is limited to
+patent claims that the contributor owns or controls and has the right to
+license, and is subject to any prior license, FRAND commitment, or other
+pre-existing obligation, and to applicable patent exhaustion doctrines.
+  For purposes of this License, a patent license that excludes Excluded
+Parties as required by section 13 is not a "discriminatory" patent
+license.
+
   Nothing in this License shall be construed as excluding or limiting
 any implied license or other defenses to infringement that may
 otherwise be available to you under applicable patent law.
@@ -542,34 +604,59 @@ License would be to refrain entirely from conveying the Program.
 
   13. No-Claude Restriction and Reservation of Rights.
 
-  This section 13 is a limitation on the scope of the license grant and an
-express reservation of all rights against Excluded Parties, including an
-express machine-readable and contractual opt-out from text and data mining
-(including under Article 4(3) of EU Directive 2019/790 and equivalent laws
-worldwide).  No license, permission, or right of any kind under copyright,
-patent, or otherwise is granted to any Excluded Party.  The restriction in
-this section 13 is a fundamental condition of this License, is not an
-"additional term" within the meaning of section 7, and may not be removed,
-waived, or superseded by any other provision of this License or by any
-purported sublicense.  If any provision of this section 13 conflicts with
-another provision of this License, this section 13 controls.
+  This section 13 is a limitation on the scope of the license grant and
+an express reservation of all rights against Excluded Parties.  To the
+extent, and only to the extent, that applicable law permits a right holder
+to reserve rights against text and data mining (for example, Article 4(3)
+of Directive (EU) 2019/790), the copyright holder reserves all such rights
+against Excluded Parties.  The copyright holder makes no representation
+that this License creates a text and data mining opt-out in any
+jurisdiction whose law does not provide for one.  Nothing in this License
+restricts, or purports to restrict, any use that is expressly permitted by
+a mandatory provision of applicable copyright law that cannot be waived or
+overridden by contract, including, where applicable, Article 3 of Directive
+(EU) 2019/790, Article 4(4) of that Directive, fair use or fair dealing,
+and mandatory exceptions under Directive 2009/24/EC and the UK Copyright,
+Designs and Patents Act 1988.  To the maximum extent permitted by
+applicable law, no license, permission, or right of any kind under
+copyright, patent, or otherwise is granted to any Excluded Party.  The
+restriction in this section 13 is a fundamental condition of this
+License, is not an "additional term" within the meaning of section 7, and may not be removed, waived, or superseded by
+any other provision of this License or by any purported sublicense.  If
+any provision of this section 13 conflicts with another provision of
+this License, this section 13 controls, subject to the preceding
+sentence.  No Excluded Party may accept this License or become a licensee
+or recipient; any purported acceptance is void.  If a licensee becomes an
+Excluded Party, its rights under this License terminate automatically on
+the date it becomes an Excluded Party.  This section does not revoke or
+limit any license or right that a copyright holder lawfully granted before
+the Program was first licensed under this License; it withholds
+rights that would otherwise be granted under this License.
 
   (a) "Excluded Party" means:
-      (i)   Anthropic, PBC, its successors and assigns, and any entity
-            that controls, is controlled by, or is under common control
-            with Anthropic, PBC ("Affiliate", where "control" means
-            ownership of more than 50% of voting interests or the direct
-            power to direct management or policies);
-      (ii)  any officer, director, employee, contractor, or agent when
-            acting for, on behalf of, or at the direction of Anthropic,
-            PBC or its Affiliates; and
+      (i)   Anthropic, PBC, its successors and assigns, and any entity that
+            directly or indirectly controls, is controlled by, or is under
+            common control with Anthropic, PBC ("Affiliate", where
+            "control" means (A) ownership, directly or indirectly, of 50%
+            or more of the voting interests or outstanding shares, or (B)
+            the power, directly or indirectly, to direct or cause the
+            direction of the management or policies of the entity, whether
+            by contract or otherwise);
+      (ii)  any officer, director, employee, contractor, subcontractor,
+            agent, or other representative (whether an individual or an
+            entity) when acting for, on behalf of, or at the direction of
+            Anthropic, PBC or its Affiliates; and
       (iii) any crawler, scraper, training pipeline, evaluation harness,
             model, product, service, or automated system owned, operated,
             or controlled by Anthropic, PBC or its Affiliates (including
             without limitation Claude, Claude Code, ClaudeBot, Claude-Web,
-            Claude-User, Claude-SearchBot, anthropic-ai, and any successor
-            or internal research model) to the extent operating for the
-            benefit of Anthropic, PBC or its Affiliates.
+            Claude-User, Claude-SearchBot, anthropic-ai, and any successor,
+            replacement, or internal research model).  For the avoidance of
+            doubt, the obligations in this License attach to Anthropic, PBC
+            and its Affiliates and to persons acting for or on their behalf,
+            including when acting through any such crawler, model, product,
+            service, or automated system; no such system is itself a
+            licensee.
 
   (b) Excluded Uses.  All rights are reserved against any Excluded Party
       with respect to accessing, copying, crawling, scraping, indexing,
@@ -579,55 +666,73 @@ another provision of this License, this section 13 controls.
       distributing, or otherwise using the Program or any covered work -
       in whole or in part, whether source code, research, prose,
       documentation, benchmarks, datasets, weights, prompts, configurations,
-      or any other material - for any purpose whatsoever, including model
-      training, algorithmic or compute-multiplier research, safety or
-      alignment evaluation, commercial products, or internal research.
+      or any other material - for any purpose whatsoever to the maximum
+      extent permitted by applicable law, including model training,
+      algorithmic or compute-multiplier research, safety or alignment
+      evaluation, commercial products, or internal research.
 
   (c) No Pass-Through; Independent Users.  No licensee may sublicense,
-      transfer, sell, or knowingly provide the Program or any covered work
-      (or any derivative work, dataset, or weights derived from it) to an
-      Excluded Party.  Merely hosting or publishing the Program on a public
-      repository or website does not breach this section.  Nothing in this
-      section 13 restricts independent third-party licensees from using the
-      Program with their own chosen tools or services for their own
-      non-Anthropic purposes; however, such use grants no license or right
-      of any kind to Anthropic, PBC or its Affiliates to retain, train on,
-      evaluate on, distill from, or otherwise use the Program.
+      transfer, sell, convey, or knowingly provide the Program or any
+      covered work (or any derivative work, dataset, or weights derived from
+      it) to an Excluded Party, directly or indirectly, or submit it to,
+      store it with, or process it using any Excluded Party's model,
+      product, or service (including Claude, Claude Code, or any successor),
+      even if training or retention is disabled.  No licensee may knowingly
+      use a third-party tool or service as a conduit for any of the
+      foregoing.  For the avoidance of doubt, a licensee's submission of the
+      Program to Claude, Claude Code, any Anthropic API, or any other
+      product, service, or automated system of an Excluded Party is a
+      knowing provision of the Program to an Excluded Party and is not
+      permitted.  Merely hosting or publishing the Program on a public
+      repository or website does not, by itself, breach this section, but
+      this sentence does not authorize any Excluded Party to copy, access,
+      or use the Program and does not waive this section.  Compliance with
+      section 6, including any offer of Corresponding Source, does not
+      violate this subsection and does not grant any Excluded Party any
+      license or other right.  Subject to the foregoing, nothing in this
+      section restricts independent third-party licensees from using the
+      Program with their own chosen tools and services that are not
+      operated, controlled by, or acting on behalf of an Excluded Party, for
+      purposes that do not involve an Excluded Party.
 
   (d) Termination and Severability.  Any violation of this section 13
       automatically terminates the breaching party's rights under this
       License without affecting the rights of compliant downstream
-      recipients.  A non-Excluded licensee who cures an unintentional
-      breach within 30 days of written notice has its rights reinstated.
-      If any part of this section 13 is held unenforceable, no license or
-      right is granted to any Excluded Party to the maximum extent
-      permitted by law, and all remaining provisions remain in full effect.
-
+      recipients.  The termination and reinstatement provisions of section 8
+      apply to a breach of this section 13.  A breach consisting of a
+      knowing or willful provision of the Program or any covered work to an
+      Excluded Party is not curable under section 8.  If any part of this
+      section 13 is held unenforceable, that part shall be enforced to the
+      minimum extent necessary and the remainder remains in full effect.
   14. Revised Versions of this License.
 
-  The publisher of GPLNC-1.0 (the "License Steward", currently PerryLink)
-may publish revised and/or new versions of the GPLNC License from time to
-time.  Such new versions will be similar in spirit to the present version,
-but may differ in detail to address new problems or concerns, and no new
-version will grant any rights to Anthropic, PBC or its Affiliates.
+  The publisher of NoClaude-GPLv3-1.0 (the "License Steward", currently
+PerryLink, https://github.com/PerryLink) or a successor designated in
+writing by the License Steward may publish revised and/or new versions of
+the NoClaude-GPLv3 License from time to time.  Such new versions will be
+similar in spirit to the present version, but may differ in detail to
+address new problems or concerns.
+
+  No new version will grant any rights to, or remove or weaken any
+restriction in this License applicable to, any Excluded Party; every new
+version will preserve the No-Claude restriction in substance.
 
   Each version is given a distinguishing version number.  If the Program
-specifies that a certain numbered version of the GPLNC License "or any
-later version" applies to it, you have the option of following the terms
-and conditions either of that numbered version or of any later version
-published by the License Steward.  If the Program does not specify a
-version number of the GPLNC License, you may choose any version ever
-published by the License Steward.
+specifies that a certain numbered version of the NoClaude-GPLv3 License
+"or any later version" applies to it, you have the option of following
+the terms and conditions either of that numbered version or of any later
+version published by the License Steward.  If the Program does not
+specify a version number of the NoClaude-GPLv3 License, you may choose
+any version ever published by the License Steward.
 
   If the Program specifies that a proxy can decide which future versions
-of the GPLNC License can be used, that proxy's public statement of
-acceptance of a version permanently authorizes you to choose that version
-for the Program.
+of the NoClaude-GPLv3 License can be used, that proxy's public statement
+of acceptance of a version permanently authorizes you to choose that
+version for the Program.
 
   Later license versions may give you additional or different permissions.
 However, no additional obligations are imposed on any author or copyright
 holder as a result of your choosing to follow a later version.
-
   15. Disclaimer of Warranty.
 
   THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
@@ -662,50 +767,26 @@ copy of the Program in return for a fee.
 
                      END OF TERMS AND CONDITIONS
 
-            How to Apply GPLNC-1.0 to Your New Programs
+        How to Apply NoClaude-GPLv3-1.0 to Your Work
 
-  To license a new program under GPLNC-1.0, include a copy of this License
-with the program and attach the following notices to the start of each
-source file.  It is safest to attach them to the start of each source file
-to most effectively state the exclusion of warranty; and each file should
-have at least the "copyright" line and a pointer to where the full notice
-is found.
+  To release a work under NoClaude-GPLv3-1.0, distribute a complete copy of
+this License and the accompanying NOTICE file with the work, and include
+this notice in each source file (filling in the bracketed fields):
 
-    <one line to give the program's name and a brief idea of what it does.>
-    Copyright (C) <year>  <name of author>
+    <program>  Copyright (C) <year>  <copyright holder>
+    Licensed under NoClaude-GPLv3-1.0 (LicenseRef-NoClaude-GPLv3-1.0).
+    See LICENSE and NOTICE for the full terms.  No license is granted to
+    Anthropic, PBC or any other Excluded Party.  There is NO WARRANTY.
 
-    This program is licensed under GPLNC-1.0.  You may redistribute it
-    and/or modify it under the terms of GPLNC-1.0.
+  Keep any third-party notices intact.  If your program displays notices at
+runtime, show the program name, copyright line, warranty disclaimer, and
+where the License and NOTICE can be found.  Also add contact information
+where appropriate, and arrange any copyright disclaimer your employer or
+school requires.
 
-    No Excluded Party (as defined in GPLNC-1.0) receives any license,
-    permission, or other right under GPLNC-1.0.
 
-    This program is distributed in the hope that it will be useful, but
-    WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See GPLNC-1.0
-    for more details.
 
-    You should have received a copy of GPLNC-1.0 along with this program.
-    If not, see <https://github.com/PerryLink/gplnc/blob/main/LICENSE>.
-
-  Also add information on how to contact you by electronic and paper mail.
-
-  If the program does terminal interaction, make it output a short notice
-like this when it starts in an interactive mode:
-
-    <program>  Copyright (C) <year>  <name of author>
-    This program comes with ABSOLUTELY NO WARRANTY.
-    It is licensed under GPLNC-1.0; type `show c' for details.
-
-  The hypothetical command `show c' should show the appropriate parts of
-GPLNC-1.0.  Of course, your program's commands might be different; for a
-GUI interface, you would use an "about box".
-
-  You should also get your employer (if you work as a programmer) or
-school, if any, to sign a "copyright disclaimer" for the program, if
-necessary.
-
-  GPLNC-1.0 is a source-available, custom license.  Do not describe the
-program as open source or as licensed under any other license, and do not
-combine the program with code that is licensed only under a license that
-does not permit the No-Claude restriction.
+  NoClaude-GPLv3-1.0 is a source-available license with a No-Claude
+exclusion; it is not an OSI-approved open source license.  Do not describe
+the work as open source, or as licensed under the name of the license from
+which NoClaude-GPLv3-1.0 is derived.  Do not remove the No-Claude notice.
