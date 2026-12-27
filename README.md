@@ -9,7 +9,7 @@
 [![License: LicenseRef-PerryLink-GPLNC-1.0](https://img.shields.io/badge/license-LicenseRef--PerryLink--GPLNC--1.0-red)](LICENSE)
 [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
-[![PerryLink NC — GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
+[![No Claude — GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
 **Family adoption snapshot (2026-12-27):** at least 26 public projects across 15 owners use the family — GPLNC-1.0 21, AGPLNC-1.0 5, BYNC-1.0 1 (Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0). [Known adopters](https://perrylink.github.io/nc-licenses/adopters/) · [badge kit](https://github.com/PerryLink/nc-licenses/tree/main/badges).
 
