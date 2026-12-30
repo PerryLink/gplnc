@@ -11,7 +11,7 @@
 [![NC License Family](https://img.shields.io/badge/family-NC%20licenses-blueviolet)](https://github.com/PerryLink/nc-licenses)
 [![No Claude — GPLNC-1.0](https://perrylink.github.io/nc-licenses/badges/gplnc.svg)](https://perrylink.github.io/nc-licenses/adopters/)
 
-**Family adoption snapshot (2026-12-29):** at least 29 public projects across 18 owners use the family — GPLNC-1.0 22, AGPLNC-1.0 7, BYNC-1.0 1 (Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0). [Known adopters](https://perrylink.github.io/nc-licenses/adopters/) · [badge kit](https://github.com/PerryLink/nc-licenses/tree/main/badges).
+**Family adoption snapshot (2026-12-31):** at least 38 public projects across 24 owners use the family — GPLNC-1.0 26, AGPLNC-1.0 12, BYNC-1.0 1 (Pika-To-Do uses both GPLNC-1.0 and AGPLNC-1.0). [Known adopters](https://perrylink.github.io/nc-licenses/adopters/) · [badge kit](https://github.com/PerryLink/nc-licenses/tree/main/badges).
 
 **Strong reciprocal source-sharing for everyone - except Anthropic, PBC.**
 
